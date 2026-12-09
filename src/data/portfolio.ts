@@ -66,7 +66,7 @@ export interface EducationItem {
 /* Edit these to update or hide contact links. Empty values are omitted. */
 export const CONTACT_CONFIG = {
   email: 'debabratasahoo1331@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/debabrata-sahoo-ieee1331/',
+  linkedin: 'https://www.linkedin.com/in/debabrata-sahoo-product/',
   instagram: 'https://instagram.com/dev_1331_',
   github: '',
   resume: '',
